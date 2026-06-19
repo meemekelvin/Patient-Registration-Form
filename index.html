@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Registration Form </title>
+    <!-- This links  HTML file to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Patient Registration Form </h1>
+    <p>Fill in the all the details required in the details bellow </details></p>
+
+    <form class="aligned-form">
+        <label for="fname">Full Name</label>
+        <input type="text" id="fname" name="fname">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email">
+        <label for="pNumber">Phone Number</label>
+        <input type="number" id="pNumber" name="pNumber">
+        <label for="DOB">Date Of Birth</label>
+        <input type="date" id="DOB" name="DOB">
+        <lebel type="Gender">Gender</lebel>
+        <p>Male<input type="checkbox" id="Gender" name="Gender"> Female<input type="checkbox" id="Gender" name="Gender">Other<input type="checkbox" id="Gender" name="Gender"></p>
+        <fieldset>
+            <legend>Service Required</legend>
+            
+            <input type="checkbox" id="General" name="Service" value="General">
+            <label for="General">General Consultation</label><br>
+            
+            <input type="checkbox" id="Laboratory" name="Service" value="Laboratory">
+            <label for="Laboratory">Laboratory Test</label><br>
+
+            <input type="checkbox" id="Pharmacy" name="Service" value="Pharmacy">
+            <label for="Laboratory">Pharmacy</label><br>
+            
+        </fieldset> 
+         
+        <label for="county">County of Residence</label>
+        <select id="county" name="county">
+            <option value="" disabled selected>-- Select a County --</option>
+            <option value="nairobi">Nairobi</option>
+            <option value="mombasa">Mombasa</option>
+            <option value="kiambu">Kiambu</option>
+            <option value="kisumu">Kisumu</option>
+        </select>
+                    
+        <label for="comments">Additional Comments</label>
+        <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+    
+
+</body>
+</html>
